@@ -23,6 +23,8 @@ That's a fair question. We can see from the above picture that the methods both 
 
 Python is slow.
 
+...er than fortran
+
 ![Run time for python and fortran when computing pi](https://raw.githubusercontent.com/drewejohnson/compyled/master/figs/pi_runtime.png)
 
 Even for this simple exercise, the compiled fortran is about 10-times faster when many many points are used. This is largely due to the benefits received from a compiled, statically-typed language rather than an interpreted, dynamically-typed program. Rather than rehash what many people on the internet have said, links are provided.
